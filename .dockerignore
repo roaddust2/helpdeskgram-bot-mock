@@ -1,0 +1,13 @@
+.venv
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.pytest_cache
+tests
+example.env
+Makefile
+README.md
+Dockerfile
+.dockerignore
