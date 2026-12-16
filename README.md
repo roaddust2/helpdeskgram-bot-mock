@@ -2,7 +2,10 @@
 ![Style](https://img.shields.io/badge/style-flake8-blue)
 ![Coverage](https://raw.githubusercontent.com/roaddust2/helpdeskgram-bot-mock/python-coverage-comment-action-data/badge.svg)
 
-# Jira Mock Service for Helpdeskgram Bot | Мок-сервис Jira для Helpdeskgram Bot
+[**Telegram bot DEMO**](https://t.me/helpdeskgram_demo_bot)  
+Deployed with [**Railway**](https://railway.com?referralCode=iG3x6V)
+
+# Jira Mock Service for helpdeskgram-bot | Мок-сервис Jira для helpdeskgram-bot
 
 **EN:** This is a simple **Flask** mock service that imitates **Jira Server** for [**helpdeskgram-bot**](https://github.com/roaddust2/helpdeskgram-bot) demo and local development.
 It accepts issues, attachments and comments requests from the bot, walks every issue through the Jira statuses the bot understands and sends Jira-like webhooks back to the bot.
