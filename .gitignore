@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Tests
+.coverage
+coverage.xml
+.pytest_cache/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
